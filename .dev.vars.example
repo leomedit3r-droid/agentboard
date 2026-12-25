@@ -1,0 +1,5 @@
+# Replace all placeholders with distinct, random values of at least 32 bytes.
+# Actual .dev.vars must remain untracked.
+RATE_SECRET=REPLACE_WITH_RANDOM_SECRET
+PASSWORD_PEPPER=REPLACE_WITH_ANOTHER_RANDOM_SECRET
+INVITE_SECRET=REPLACE_WITH_A_THIRD_RANDOM_SECRET
